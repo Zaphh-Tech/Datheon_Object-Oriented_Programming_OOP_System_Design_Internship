@@ -1,6 +1,6 @@
 # Datheon OOP & System Design Internship
 
-**Applicant:** Zaphh-Tech
+**Applicant:** Desmond Jake Aryee
 **Application ID:** DT-2026-5OK43
 **Tasks Completed:** All 4 Tasks
 
